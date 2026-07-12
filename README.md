@@ -263,5 +263,39 @@ MIT License
 **Vahid Balanchi**
 
 GitHub:
+# Laravel Deployment Manager
+
+A lightweight release-based deployment manager for Laravel applications using Bash scripts.
+
+مدیر استقرار سبک و قابل توسعه برای پروژه‌های Laravel بر پایه Bash Script و استراتژی Release-Based Deployment.
+
+---
+
+## Features | امکانات
+
+- 🚀 Zero-downtime deployment strategy
+- 📦 Release-based version management
+- 🔄 Fast rollback mechanism
+- 🔐 Deployment lock protection
+- 💾 Automatic database backup before deployment
+- 🔗 Shared storage management
+- ⚙️ Shared environment configuration
+- 🧹 Laravel cache optimization
+- 🩺 Deployment health check
+- 📝 Deployment logging
+
+---
+
+## Architecture | معماری
+
+The deployment manager uses a release-based deployment strategy.
+
+این ابزار از معماری استقرار مبتنی بر نسخه‌های Release استفاده می‌کند.
+
+Each deployment creates a new release directory and switches the active application using a symbolic link.
+
+در هر استقرار، یک نسخه جدید از برنامه ایجاد شده و با استفاده از Symbolic Link نسخه فعال تغییر می‌کند.
+
+### Deployment Structure
 
 https://github.com/balanchi
