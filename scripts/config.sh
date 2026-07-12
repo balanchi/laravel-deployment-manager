@@ -6,10 +6,10 @@
 
 # Root directory of Laravel project
 APP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-
-# Deployment branch
-REPOSITORY_URL="https://github.com/balanchi/MedadRangi.git"
-DEPLOY_BRANCH="main"
+APP_NAME="$(basename "$APP_ROOT")"
+# Git repository configuration
+REPOSITORY_URL="${REPOSITORY_URL:-}"
+DEPLOY_BRANCH="${DEPLOY_BRANCH:-main}"
 
 #######################################
 # PHP & Composer
@@ -22,7 +22,7 @@ COMPOSER_BIN="${COMPOSER_BIN:-composer}"
 # Deployment Root
 #######################################
 
-DEPLOY_ROOT="$HOME/deployment"
+DEPLOY_ROOT="${DEPLOY_ROOT:-$HOME/deployment}"
 
 #######################################
 # Deployment Directories
@@ -63,6 +63,7 @@ ENABLE_STORAGE_LINK=true
 ENABLE_EMAIL_NOTIFICATION=false
 
 ENABLE_TELEGRAM_NOTIFICATION=false
+
 #######################################
 # Release Retention
 #######################################
@@ -74,8 +75,3 @@ KEEP_RELEASES=5
 #######################################
 
 LOG_DIR="$DEPLOY_ROOT/logs"
-#######################################
-# Application Root
-#######################################
-
-APP_ROOT="$HOME/medadrangi"
