@@ -1,0 +1,30 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.*
+
+# Deployment runtime files
+deployment/
+releases/
+shared/
+backups/
+logs/
+locks/
+
+# Local testing
+test/
+tests/tmp/
