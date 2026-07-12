@@ -1,4 +1,11 @@
 # Laravel Deployment Manager 🚀
+![GitHub release](https://img.shields.io/github/v/release/balanchi/laravel-deployment-manager)
+![GitHub license](https://img.shields.io/github/license/balanchi/laravel-deployment-manager)
+![GitHub stars](https://img.shields.io/github/stars/balanchi/laravel-deployment-manager)
+![Platform](https://img.shields.io/badge/platform-Linux-blue)
+![Laravel](https://img.shields.io/badge/Laravel-11-red)
+![PHP](https://img.shields.io/badge/PHP-8%2B-purple)
+
 
 A lightweight Bash-based deployment automation tool for Laravel applications.
 
